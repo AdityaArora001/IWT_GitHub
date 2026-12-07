@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara University Admission Portal</title>
+</head>
+<body bgcolor="#fff4e6">
+<header>
+<h1 align="center">CHITKARA UNIVERSITY</h1>
+<p align="center"><b>Explore Your Potential</b></p>
+<p align="center">Student Admission Portal | 2026-27</p><hr>
+<nav align="center" aria-label="Main navigation"><a href="#about">About</a> | <a href="#campus">Campus Life</a> | <a href="#admission">Apply Now</a> | <a href="#contact">Contact</a></nav><hr>
+</header>
+<main>
+<section id="about">
+<h2>Welcome to Chitkara University</h2>
+<img src="chitkara.jpg" alt="Chitkara University campus building" width="220" height="120">
+<p>Chitkara University provides opportunities for students to learn, develop practical skills and prepare for their future careers.</p>
+<h3>Our Aim</h3><p>To encourage innovation, creativity, teamwork and academic excellence.</p>
+</section>
+<section id="campus">
+<h2>Campus Highlights</h2>
+<ul><li>Modern classrooms and laboratories</li><li>Library and learning resources</li><li>Sports and cultural activities</li><li>Industry exposure and career guidance</li></ul>
+<h3>Popular Courses</h3>
+<table border="1" width="100%" cellpadding="5"><caption>Course Information</caption><tr><th>Course</th><th>Duration</th></tr><tr><td>B.Tech CSE</td><td>4 Years</td></tr><tr><td>BCA</td><td>3 Years</td></tr><tr><td>BBA</td><td>3 Years</td></tr></table>
+</section>
+<section id="admission">
+<h2>Student Registration Form</h2>
+<p>Enter your details below to prepare your admission enquiry.</p>
+<form action="#" method="post"><fieldset><legend>Personal Details</legend>
+<label for="name">Full Name:</label> <input id="name" name="name" autocomplete="name" required minlength="3"><br><br>
+<label for="email">Email:</label> <input id="email" name="email" type="email" autocomplete="email" required><br><br>
+<label for="phone">Mobile Number:</label> <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" aria-describedby="help" required><small id="help"> Enter 10 digits.</small><br><br>
+<label for="course">Select Course:</label> <select id="course" name="course" required><option value="">Choose course</option><option>B.Tech CSE</option><option>BCA</option><option>BBA</option></select><br><br>
+<fieldset><legend>Gender</legend><input id="male" type="radio" name="gender" value="Male" required><label for="male">Male</label> <input id="female" type="radio" name="gender" value="Female"><label for="female">Female</label> <input id="other" type="radio" name="gender" value="Other"><label for="other">Other</label></fieldset><br>
+<label for="reason">Why do you want to join?</label><br><textarea id="reason" name="reason" rows="2" cols="30"></textarea><br><br>
+<input id="confirm" type="checkbox" name="confirm" required><label for="confirm">I confirm my details are correct.</label><br><br>
+<button type="submit">Submit Enquiry</button> <button type="reset">Clear Form</button>
+</fieldset></form>
+</section>
+</main>
+<footer id="contact"><hr><h3>Contact Information</h3><address>Chitkara University, Punjab<br>Website: <a href="https://www.chitkara.edu.in/">Official University Website</a></address><p align="center">© 2026 Student Admission Project</p></footer>
+</body>
+</html>
+

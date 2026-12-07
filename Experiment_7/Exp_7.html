@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Chitkara University - Enhanced Registration Portal</title></head>
+<body bgcolor="#f4faf7" text="#2d3748" link="#2f855a" vlink="#4a5568" style="font-family: sans-serif; margin: 0px; padding: 15px;">
+<center>
+    <h2><font color="#2f855a" size="5">Chitkara University Online Registration Form</font></h2>
+    <p style="margin: 5px 0 10px 0; font-size: 14px;"><b>Review the structural rules and provide valid parameters. Fields marked with (*) are mandatory.</b></p>
+    <hr color="#c6f6d5" width="100%" size="1">
+    
+    <!-- Main Two-Column Structure Table to Fill Out Entire Screen Spacing -->
+    <table width="100%" border="0" cellspacing="10" cellpadding="0">
+        <tr valign="top">
+            <!-- Left Informational Text Box Block - Balanced for Single-Page Heights -->
+            <td width="48%" bgcolor="#e6fffa" style="border: 1px solid #cbd5e1; padding: 15px; line-height: 1.4; font-size: 14px;">
+                <h3 style="margin-top: 0px;"><font color="#234e52">HTML5 Guardrail Architecture & Guidelines</font></h3>
+                <p style="margin: 5px 0;">This structure utilizes built-in browser engine logic parameters to validate input criteria prior to database node storage operations, reducing latency overhead metrics across academic branches.</p>
+                <h4><font color="#234e52">Mandatory Academic Validation Rules:</font></h4>
+                <p style="margin: 4px 0; font-size: 13px;">&bull; <b>Full Name Fields:</b> Only standard alphabetical character strings are accepted (min 3, max 30).</p>
+                <p style="margin: 4px 0; font-size: 13px;">&bull; <b>University Roll Index:</b> Must strictly mirror the standard campus format sequence: <i>CU-YYYY-XXXX</i>.</p>
+                <p style="margin: 4px 0; font-size: 13px;">&bull; <b>Age Boundaries:</b> The system blocks entries outside our criteria. Date limits restrict candidates between 17 and 25.</p>
+                <p style="margin: 4px 0; font-size: 13px;">&bull; <b>Primary Phone Matrix:</b> Expects a matching 10-digit Indian numerical string without international dialing codes.</p>
+                <p style="margin: 4px 0; font-size: 13px;">&bull; <b>Password Core Density:</b> Requires a minimum density threshold of 8 characters blending digits with alphabetic text matrices.</p>
+                <br>
+                <h4><font color="#234e52">Helpdesk Support Channels:</font></h4>
+                <p style="margin: 2px 0; font-size: 13px;"><b>General Admissions Desk:</b> admissions@chitkara.edu.in (24-Hour Response)</p>
+                <p style="margin: 2px 0; font-size: 13px;"><b>Technical Support Room:</b> Block A, Laboratory 102 (09:00 AM - 05:00 PM IST)</p>
+            </td>
+
+            <!-- Right Validated Registration Form Grid - Compacted for Perfect 1-Page Printing -->
+            <td width="52%">
+                <form action="" method="post">
+                    <table width="100%" border="1" cellpadding="4" cellspacing="0" bgcolor="#ffffff" bordercolor="#c6f6d5" style="font-size: 14px;">
+                        <tr bgcolor="#e6fffa"><td colspan="2"><b><font color="#234e52">Required Entry Parameters</font></b></td></tr>
+                        <tr><td width="35%">Full Name (*):</td><td><input type="text" name="fullname" value="Aarav Sharma" pattern="[A-Za-z ]{3,30}" minlength="3" maxlength="30" style="width:92%;" required></td></tr>
+                        <tr><td>University Roll (*):</td><td><input type="text" name="rollno" value="CU-2026-1402" pattern="CU-[0-9]{4}-[0-9]{4}" title="Format: CU-YYYY-XXXX" style="width:92%;" required></td></tr>
+                        <tr><td>Email Address (*):</td><td><input type="email" name="email" value="aarav.sharma@student.edu" style="width:92%;" required></td></tr>
+                        <tr><td>Secure Password (*):</td><td><input type="password" name="pwd" value="StudentSecure99" minlength="8" style="width:92%;" required></td></tr>
+                        <tr><td>Date of Birth (*):</td><td><input type="date" name="dob" value="2004-08-15" min="2001-01-01" max="2009-12-31" style="width:92%;" required></td></tr>
+                        <tr><td>Primary Phone (*):</td><td><input type="tel" name="phone" value="9876543210" pattern="[0-9]{10}" maxlength="10" style="width:92%;" required></td></tr>
+                        <tr><td>Select Stream (*):</td><td>
+                            <select name="course" style="width:94%;" required>
+                                <option value="cse" selected>B.Tech (Computer Science & Engineering)</option>
+                                <option value="mba">Master of Business Administration (MBA)</option>
+                                <option value="mbbs">Bachelor of Medicine (MBBS Core)</option>
+                            </select>
+                        </td></tr>
+                        <tr><td>Credits Selection:</td><td><input type="number" name="credits" value="20" min="12" max="28" style="width:40%;"> <font size="2" color="#4a5568">(Range: 12-28)</font></td></tr>
+                        <tr bgcolor="#e6fffa"><td colspan="2"><b><font color="#234e52">Communication Address Parameters</font></b></td></tr>
+                        <tr><td>Street Address (*):</td><td><textarea name="address" rows="1" style="width:92%; font-family:sans-serif;" required>House No. 42, Sector 15-A</textarea></td></tr>
+                        <tr><td>City & State (*):</td><td><input type="text" name="city" value="Chandigarh" style="width:43%;" required> <input type="text" name="state" value="Punjab" style="width:43%;" required></td></tr>
+                        <tr><td>Pincode Index (*):</td><td><input type="text" name="pincode" value="160015" pattern="[0-9]{6}" maxlength="6" style="width:92%;" required></td></tr>
+                        <tr bgcolor="#f0fff4"><td colspan="2" align="center">
+                            <input type="submit" value="Submit Form Data" style="font-weight:bold; padding:3px 10px;"> &nbsp; <input type="reset" value="Reset All" style="padding:3px 10px;">
+                        </td></tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+    </table>
+    <hr color="#c6f6d5" width="100%" size="1">
+    <p style="margin: 0px;"><small><font color="#718096">&copy; 2026 Chitkara Educational Trust. All validation protocols and entry policies apply.</font></small></p>
+</center>
+</body>
+</html>

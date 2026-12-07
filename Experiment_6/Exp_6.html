@@ -1,0 +1,67 @@
+<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body bgcolor="#eef5f9">
+
+<center>
+<h1><font color="#24527a">Student Registration Form</font></h1>
+<p>Fill in the details to complete registration</p>
+</center>
+<hr>
+
+<form>
+<table align="center" width="82%" cellpadding="4" bgcolor="white">
+
+<tr><td><b>Name:</b></td><td><input type="text" required minlength="3" maxlength="30" pattern="[A-Za-z ]+" placeholder="Full name"></td></tr>
+<tr><td><b>Password:</b></td><td><input type="password" required minlength="6" maxlength="15" placeholder="6-15 characters"></td></tr>
+<tr><td><b>Roll No.:</b></td><td><input type="text" required pattern="[0-9]{2,10}" placeholder="Roll number"></td></tr>
+<tr><td><b>Email:</b></td><td><input type="email" required placeholder="example@gmail.com"></td></tr>
+<tr><td><b>Mobile:</b></td><td><input type="tel" required pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 digit number"></td></tr>
+<tr><td><b>Age:</b></td><td><input type="number" required min="15" max="30"></td></tr>
+<tr><td><b>DOB:</b></td><td><input type="date" required></td></tr>
+
+<tr><td><b>Course:</b></td><td>
+<select required>
+<option value="">-- Select Course --</option><option>B.Tech CSE</option>
+<option>B.Tech AI</option><option>BCA</option><option>BBA</option>
+</select></td></tr>
+
+<tr><td><b>Semester:</b></td><td><input type="number" required min="1" max="8"></td></tr>
+
+<tr><td><b>Gender:</b></td><td>
+<input type="radio" name="gender" required> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other</td></tr>
+
+<tr><td><b>Interests:</b></td><td>
+<input type="checkbox"> Coding
+<input type="checkbox"> Sports
+<input type="checkbox"> Music</td></tr>
+
+<tr><td><b>Address:</b></td><td>
+<textarea rows="2" cols="35" required minlength="10" maxlength="100" placeholder="Enter your address"></textarea></td></tr>
+
+<tr><td><b>Photo:</b></td><td>
+<input type="file" required accept=".jpg,.jpeg,.png"></td></tr>
+
+<tr><td colspan="2">
+<input type="checkbox" required> I confirm that all information is correct.
+</td></tr>
+
+<tr><td colspan="2" align="center">
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+<button type="button" onclick="alert('Thank you for visiting!')">Help</button>
+</td></tr>
+
+</table>
+</form>
+
+<hr>
+<center><small>Student Registration Portal | 2026</small></center>
+
+</body>
+</html>
