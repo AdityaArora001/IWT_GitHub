@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Cuisine Restaurant</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: Arial, sans-serif;
+  background: #fff8f0; color: #333;
+}
+header {
+  background: #4b2e2e; color: white;
+  text-align: center; padding: 20px;
+}
+nav {
+  background: #704747; padding: 12px;
+  text-align: center;
+}
+nav a {
+  color: white; margin: 12px;
+  text-decoration: none;
+}
+nav a:hover { color: #ffd699; }
+.container { padding: 20px; text-align: center; }
+.cards {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 20px; max-width: 850px; margin: auto;
+}
+.card {
+  background: white; padding: 20px;
+  border-radius: 10px; box-shadow: 0 2px 8px #ccc;
+}
+.card h3 { color: #704747; }
+a:focus, button:focus {
+  outline: 3px solid orange;
+}
+button {
+  background: #704747; color: white;
+  padding: 10px 18px; border: none;
+  border-radius: 5px; cursor: pointer;
+}
+footer {
+  background: #4b2e2e; color: white;
+  text-align: center; padding: 15px;
+}
+@media(max-width:600px) {
+  .cards { grid-template-columns: 1fr; }
+  nav a { display: inline-block; margin: 7px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>La Cuisine Restaurant</h1>
+  <p>Fresh Food, Wonderful Experience</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#menu">Menu</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="container" id="home">
+  <h2>Welcome to La Cuisine</h2>
+  <p>Enjoy delicious meals prepared with fresh ingredients.</p>
+  <button onclick="alert('Welcome to La Cuisine!')">Explore More</button>
+</section>
+
+<section class="container" id="menu">
+  <h2>Our Updated Menu</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Italian Pasta</h3>
+      <p>Creamy pasta with fresh herbs.</p>
+      <p>Price: ₹299</p>
+    </div>
+    <div class="card">
+      <h3>Veggie Pizza</h3>
+      <p>Fresh vegetables with melted cheese.</p>
+      <p>Price: ₹349</p>
+    </div>
+  </div>
+</section>
+<section class="container" id="about">
+  <h2>About Us</h2>
+  <p>We provide quality food and excellent service.</p>
+</section>
+<footer>
+  <p>© 2026 La Cuisine Restaurant</p>
+</footer>
+
+</body>
+</html>

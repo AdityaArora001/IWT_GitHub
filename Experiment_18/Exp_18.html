@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>La Cuisine Restaurant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+@page { size: A4 portrait; margin: 8mm; }
+body { background: #fff5e6; font-family: Arial; color: #49352d; }
+h1,h2 { color: brown; }
+h1::after { content: " ★"; color: orange; }
+.card { border: 1px solid #ead5bd; transition: .3s; }
+.card:hover { transform: translateY(-4px); background: #fff0dc; }
+.price { color: brown; font-weight: bold; }
+.special { background: #f2d7bd; }
+footer { background: #713b2d; color: white; }
+@media print { .card { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<div class="container py-3">
+<header class="text-center rounded p-3 mb-3 shadow-sm" style="background:#f7dfc2">
+<h1 class="fw-bold">La Cuisine Restaurant</h1>
+<p class="mb-1">Good Food, Great Memories!</p>
+<p class="mb-0">Experience the Taste of Luxury</p>
+</header>
+<h2 class="text-center fw-bold my-3">Appetizers & Starters</h2>
+<div class="row g-3 text-center">
+<div class="col-6"><div class="card p-3 h-100"><h5>Honey Chilli Potato</h5><p class="small">Crispy potatoes in spicy sauce.</p><span class="price">₹220</span></div></div>
+<div class="col-6"><div class="card p-3 h-100"><h5>Paneer Tikka</h5><p class="small">Grilled paneer with Indian spices.</p><span class="price">₹280</span></div></div>
+</div>
+<h2 class="text-center fw-bold my-3">Main Course</h2>
+<div class="row g-3 text-center">
+<div class="col-6"><div class="card p-3 h-100"><h5>White Sauce Pasta</h5><p class="small">Creamy pasta with herbs.</p><span class="price">₹320</span></div></div>
+<div class="col-6"><div class="card p-3 h-100"><h5>Shahi Paneer</h5><p class="small">Paneer in creamy gravy.</p><span class="price">₹350</span></div></div>
+</div>
+<h2 class="text-center fw-bold my-3">Desserts & Drinks</h2>
+<div class="row g-3 text-center">
+<div class="col-6"><div class="card p-3 h-100"><h5>Chocolate Brownie</h5><p class="small">Rich chocolate dessert.</p><span class="price">₹180</span></div></div>
+<div class="col-6"><div class="card p-3 h-100"><h5>Red Velvet Cake</h5><p class="small">Soft cake with cream cheese.</p><span class="price">₹220</span></div></div>
+</div>
+<div class="special text-center rounded p-3 my-3">
+<h3>Chef's Special</h3>
+<p>Signature Pasta - ₹399</p>
+<button class="btn btn-danger btn-sm">Order Now</button>
+</div>
+<footer class="text-center rounded p-3">
+<h5>LA CUISINE RESTAURANT</h5>
+<p>Fresh Food | Great Taste | Happy Moments</p>
+<p>Contact: +91 98765 43210</p>
+</footer>
+</div>
+</body>
+</html>

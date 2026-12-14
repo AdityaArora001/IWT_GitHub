@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>La Cuisine Restaurant</title>
+<style>
+* { box-sizing: border-box; }
+@page { size: A4 portrait; margin: 8mm; }
+body { margin: 0; background: #fff5e6; font-family: Arial; color: #49352d; }
+.page { min-height: 281mm; display: flex; flex-direction: column; padding: 5px; }
+header { text-align: center; padding: 22px; background: #f7dfc2; }
+h1 { color: brown; font-size: 30px; margin: 5px; }
+h1::after { content: " ★"; color: orange; }
+header p { margin: 7px; }
+main { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; }
+h2 { color: brown; text-align: center; font-size: 19px; margin: 12px; }
+h2::before { content: "✦ "; color: orange; }
+.menu { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; padding: 0 12px; }
+.card { background: white; padding: 16px 10px; border-radius: 9px; text-align: center; border: 1px solid #ead5bd; }
+.card h3 { color: #813b2e; font-size: 15px; margin: 5px; }
+.card h3::after { content: " ✨"; }
+.card p { font-size: 12px; color: #777; margin: 7px; }
+.price { color: brown; font-weight: bold; font-size: 14px; }
+.card:hover { background: #ffebd6; }
+.special { background: #f2d7bd; text-align: center; padding: 17px; margin: 15px 12px; border-radius: 9px; }
+button { background: brown; color: white; padding: 10px 25px; border: none; border-radius: 5px; cursor: pointer; }
+button:hover { background: orange; }
+button::after { content: " →"; }
+footer { background: #713b2d; color: white; text-align: center; padding: 15px; font-size: 13px; }
+@media print {
+body { background: white; }
+.page { height: 281mm; min-height: 281mm; }
+.card:hover { background: white; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<h1>La Cuisine Restaurant</h1>
+<p>Good Food, Great Memories!</p>
+<p>Experience the Taste of Luxury</p>
+</header>
+<main>
+<section>
+<h2>Appetizers & Starters</h2>
+<div class="menu">
+<div class="card"><h3>Honey Chilli Potato</h3><p>Crispy potatoes in sweet spicy sauce.</p><div class="price">₹220</div></div>
+<div class="card"><h3>Paneer Tikka</h3><p>Grilled paneer with Indian spices.</p><div class="price">₹280</div></div>
+<div class="card"><h3>Garlic Bread</h3><p>Toasted bread with cheese and garlic.</p><div class="price">₹180</div></div>
+</div>
+</section>
+<section>
+<h2>Main Course</h2>
+<div class="menu">
+<div class="card"><h3>White Sauce Pasta</h3><p>Creamy pasta with herbs.</p><div class="price">₹320</div></div>
+<div class="card"><h3>Shahi Paneer</h3><p>Paneer in rich creamy gravy.</p><div class="price">₹350</div></div>
+<div class="card"><h3>Italian Pizza</h3><p>Cheesy pizza with fresh toppings.</p><div class="price">₹380</div></div>
+</div>
+</section>
+<section>
+<h2>Desserts</h2>
+<div class="menu">
+<div class="card"><h3>Chocolate Brownie</h3><p>Rich chocolate dessert.</p><div class="price">₹180</div></div>
+<div class="card"><h3>Red Velvet Cake</h3><p>Soft cake with cream cheese.</p><div class="price">₹220</div></div>
+<div class="card"><h3>Chocolate Mousse</h3><p>Light and creamy dessert.</p><div class="price">₹200</div></div>
+</div>
+</section>
+<section>
+<h2>Drinks & Beverages</h2>
+<div class="menu">
+<div class="card"><h3>Cold Coffee</h3><p>Chilled coffee with creamy milk.</p><div class="price">₹160</div></div>
+<div class="card"><h3>Strawberry Mojito</h3><p>Refreshing strawberry and mint drink.</p><div class="price">₹180</div></div>
+<div class="card"><h3>Matcha Latte</h3><p>Japanese matcha with chilled milk.</p><div class="price">₹220</div></div>
+</div>
+</section>
+</main>
+<div class="special">
+<h2>Chef's Special</h2>
+<h3>La Cuisine Signature Pasta</h3>
+<button>Order Now</button>
+</div>
+<footer>
+<p>Fresh Food | Great Taste | Happy Moments | Contact: +91 98765 43210</p>
+</footer>
+</div>
+</body>
+</html>

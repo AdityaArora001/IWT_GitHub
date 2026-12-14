@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>La Cuisine - Animated Website</title>
+<style>
+* { box-sizing: border-box; }
+@page { size: A4 portrait; margin: 8mm; }
+body { margin: 0; background: #fff5e6; font-family: Arial; color: #49352d; }
+.page { min-height: 281mm; display: flex; flex-direction: column; }
+header { text-align: center; padding: 20px; background: #f7dfc2; animation: slide 1s ease; }
+h1 { color: brown; }
+h1::after { content: " ★"; color: orange; }
+header p { margin: 6px; }
+h2 { text-align: center; color: brown; }
+h2::before { content: "✦ "; color: orange; }
+.menu { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; padding: 10px; }
+.card { background: white; text-align: center; border-radius: 10px; padding: 10px; box-shadow: 0 3px 8px #d8c4b0; transition: transform .4s, box-shadow .4s; animation: appear 1s ease; }
+.card:hover { transform: translateY(-8px) scale(1.04); box-shadow: 0 8px 15px #c9a98c; }
+.card img { width: 100%; height: 95px; object-fit: cover; border-radius: 8px; transition: transform .5s; }
+.card img:hover { transform: scale(1.08) rotate(2deg); }
+.card h3 { color: brown; font-size: 14px; }
+.card p { font-size: 11px; color: #777; }
+.price { color: brown; font-weight: bold; }
+button { background: brown; color: white; padding: 11px 25px; border: none; border-radius: 6px; cursor: pointer; transition: .4s; }
+button:hover { background: orange; transform: scale(1.12); }
+button::after { content: " →"; }
+.special { text-align: center; background: #f2d7bd; margin: 12px; padding: 15px; border-radius: 10px; animation: glow 2s infinite alternate; }
+footer { background: #713b2d; color: white; text-align: center; padding: 12px; margin-top: auto; }
+@keyframes slide { from { transform: translateY(-40px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes appear { from { opacity: 0; transform: scale(.8); } to { opacity: 1; transform: scale(1); } }
+@keyframes glow { from { box-shadow: 0 0 3px #d8a77d; } to { box-shadow: 0 0 15px #c47a38; } }
+@media(max-width:600px) { .menu { grid-template-columns: repeat(2,1fr); } }
+@media print { .page { min-height: 281mm; } .card, header, .special { animation: none; } }
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<h1>La Cuisine Restaurant</h1>
+<p>Good Food, Great Memories!</p>
+<p>Experience the Taste of Luxury</p>
+</header>
+<h2>Our Special Menu</h2>
+<div class="menu">
+<div class="card"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400" alt="Potato fries"><h3>Honey Chilli Potato</h3><p>Crispy potatoes in spicy sauce.</p><div class="price">₹220</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Pizza"><h3>Italian Pizza</h3><p>Cheesy pizza with fresh toppings.</p><div class="price">₹380</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400" alt="Pasta"><h3>White Sauce Pasta</h3><p>Creamy pasta with herbs.</p><div class="price">₹320</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400" alt="Chocolate cake"><h3>Chocolate Cake</h3><p>Rich and delicious dessert.</p><div class="price">₹220</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400" alt="Cold coffee"><h3>Cold Coffee</h3><p>Chilled creamy coffee.</p><div class="price">₹160</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=400" alt="Refreshing drink"><h3>Fresh Mojito</h3><p>Refreshing mint and lime drink.</p><div class="price">₹180</div></div>
+</div>
+<div class="special">
+<h2>Chef's Special</h2>
+<h3>Signature Pasta - ₹399</h3>
+<p>Delicious creamy pasta made with fresh herbs.</p>
+<button>Order Now</button>
+</div>
+<footer>
+<b>LA CUISINE RESTAURANT</b>
+<p>Fresh Food | Great Taste | Happy Moments</p>
+<p>Contact: +91 98765 43210</p>
+</footer>
+</div>
+</body>
+</html>

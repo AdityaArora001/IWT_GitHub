@@ -1,0 +1,5 @@
+Aim (from the index): Perform maintenance of the deployed website by updating webpage content, checking
+and correcting broken links, validating HTML and CSS, and verifying accessibility and
+responsive behavior across different screen sizes.
+
+Note: The supplied practical file does not include the Experiment No. 15 body, theory, or program code.

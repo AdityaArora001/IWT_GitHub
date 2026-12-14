@@ -1,0 +1,4 @@
+Aim (from the index): Develop and deploy a complete responsive website integrating HTML5, CSS3,
+Bootstrap, testing, optimization, and deployment techniques as a mini project
+
+Note: The supplied practical file does not include the Experiment No. 15 body, theory, or program code.

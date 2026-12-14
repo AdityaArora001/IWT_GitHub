@@ -1,0 +1,4 @@
+Aim (from the index): Develop a website by applying CSS transforms, transitions, and keyframe animations
+to images, buttons, cards, and other interface elements
+
+Note: The supplied practical file does not include the Experiment No. 15 body, theory, or program code.

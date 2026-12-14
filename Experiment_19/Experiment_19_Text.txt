@@ -1,0 +1,4 @@
+Aim (from the index): Build a student portal interface using Bootstrap Navbar, responsive navigation, forms,
+buttons, cards, and grid components.
+
+Note: The supplied practical file does not include the Experiment No. 15 body, theory, or program code.
